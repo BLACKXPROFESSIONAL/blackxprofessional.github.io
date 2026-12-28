@@ -1,165 +1,206 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="BLACK X Professional Group — practical digital solutions for ambitious businesses.">
-<title>BLACK X | Professional Group</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23ffffff'/%3E%3Cpath d='M10 14h22v7H18v8h12v7H18v14h-8z' fill='%231b3555'/%3E%3Cpath d='M42 14h11l-9 17 10 19H43l-5-10-5 10H22l10-19-9-17h11l4 9z' fill='%232568c7'/%3E%3C/svg%3E">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="BLACKXPROFESSIONAL provides professional websites and practical digital solutions for businesses.">
 <meta name="theme-color" content="#ffffff">
-<meta property="og:type" content="website">
-<meta property="og:title" content="BLACK X | Professional Group">
-<meta property="og:description" content="Practical websites, software, business tools and digital solutions.">
-<meta property="og:url" content="https://blackxprofessional.github.io/">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="BLACK X | Professional Group">
-<meta name="twitter:description" content="Think beyond. Build beyond. Practical digital solutions for businesses.">
-<link rel="canonical" href="https://blackxprofessional.github.io/">
+<title>BLACKXPROFESSIONAL | Digital Solutions</title>
 
 <style>
-:root{--bg:#090b0e;--panel:#11151b;--panel2:#151b22;--text:#f4f6f8;--muted:#aab2bd;--line:#27303a;--accent:#c8a85b;--accent2:#e5d19a;--max:1160px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,Helvetica,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
-header{position:sticky;top:0;z-index:10;background:rgba(9,11,14,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:inline-flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.12em;font-size:1.02rem}.brand span{color:var(--accent)}.brand-mark{width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--accent);border-radius:7px;color:var(--accent2);font-size:.78rem;letter-spacing:-.08em;box-shadow:inset 0 0 12px #c8a85b18}nav{display:flex;gap:26px;color:#c5cbd2;font-size:.9rem}nav a:hover,.textlink:hover{color:var(--accent2)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 18px;border:1px solid var(--accent);border-radius:5px;font-weight:700;font-size:.88rem}.nav-cta:hover,.btn.primary{background:var(--accent);color:#111}.menu{display:none;background:none;color:white;border:1px solid var(--line);padding:8px 11px;border-radius:5px}
-.hero{padding:88px 0 76px;background:radial-gradient(ellipse at 78% 28%,rgba(200,168,91,.12),transparent 34%),linear-gradient(135deg,#0a0c0f,#10151b 65%,#090b0e)}
-.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:55px;align-items:center}.eyebrow{color:var(--accent2);font-size:.76rem;letter-spacing:.22em;text-transform:uppercase;font-weight:800}.hero h1{font-size:clamp(2.7rem,6vw,5.2rem);line-height:1.04;letter-spacing:-.055em;margin:18px 0}.hero h1 em{font-style:normal;color:var(--accent)}.lead{font-size:1.08rem;color:var(--muted);max-width:590px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn.secondary{border-color:#59616c;color:#e5e8ec}.hero-note{font-size:.8rem;color:#89929e;margin-top:18px}.logo-card{background:linear-gradient(145deg,#171c23,#0d1015);border:1px solid #333b46;border-radius:12px;padding:22px;box-shadow:0 24px 80px #0008}.logo-card img{display:block;width:100%;height:300px;object-fit:contain;border-radius:6px;background:#101317}.logo-caption{text-align:center;color:#9da6b1;letter-spacing:.22em;font-size:.68rem;margin-top:13px}
-section{padding:78px 0}.section-head{max-width:680px;margin-bottom:34px}.section-head h2{font-size:clamp(2rem,4vw,3rem);line-height:1.12;margin:10px 0}.section-head p{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:25px;min-height:210px}.icon{width:42px;height:42px;border:1px solid #665936;color:var(--accent2);display:grid;place-items:center;border-radius:8px;font-weight:900;margin-bottom:20px}.card h3{margin:0 0 8px;font-size:1.12rem}.card p{margin:0;color:var(--muted);font-size:.94rem}
-.about{background:#0d1116;border-block:1px solid var(--line)}.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:start}.about-mark{font-size:clamp(3rem,7vw,5.5rem);font-weight:950;letter-spacing:-.08em;color:#202833;line-height:1}.about-mark span{color:var(--accent)}.about-copy p{color:var(--muted);margin-top:0}.values{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.pill{border:1px solid var(--line);border-radius:99px;padding:7px 12px;color:#d5d9de;font-size:.82rem}
-.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}.project{padding:25px;border-radius:9px;background:linear-gradient(140deg,#171d25,#10141a);border:1px solid var(--line)}.project small{color:var(--accent2);letter-spacing:.15em;text-transform:uppercase}.project h3{margin:9px 0}.project p{color:var(--muted);margin:0}.project-note{color:#8f99a5;font-size:.82rem;margin-top:17px}
-.contact{background:radial-gradient(ellipse at 50% 100%,rgba(200,168,91,.10),transparent 55%),#0d1116;border-top:1px solid var(--line)}.contact-box{display:grid;grid-template-columns:.8fr 1.2fr;align-items:start;gap:34px;background:var(--panel);border:1px solid #343d48;border-radius:12px;padding:34px}.contact-form{display:grid;gap:13px}.contact-form label{display:grid;gap:6px;color:#d5dbe2;font-size:.88rem;font-weight:700}.contact-form input,.contact-form textarea{width:100%;background:#0b0f14;border:1px solid #343d48;border-radius:6px;padding:12px 13px;color:var(--text);font:inherit;outline:none}.contact-form input:focus,.contact-form textarea:focus{border-color:var(--accent)}.contact-form textarea{min-height:130px;resize:vertical}.contact-form button{cursor:pointer;width:max-content}.form-note{font-size:.78rem;color:#89929e;margin-top:0!important}.contact-box h2{margin:0 0 7px;font-size:2rem}.contact-box p{margin:0;color:var(--muted)}footer{padding:25px 0;color:#8f98a3;border-top:1px solid var(--line);font-size:.82rem}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-@media(max-width:800px){.contact-box{grid-template-columns:1fr}nav{display:none;position:absolute;top:76px;left:0;right:0;background:#0d1116;padding:18px 22px;border-bottom:1px solid var(--line);flex-direction:column;gap:15px}nav.open{display:flex}.menu{display:flex}.nav-cta{display:none}.hero{padding:60px 0}.hero-grid,.about-grid{grid-template-columns:1fr;gap:32px}.logo-card img{height:230px}.cards{grid-template-columns:1fr 1fr}.contact-box{align-items:flex-start;flex-direction:column}}
-@media(max-width:540px){.wrap{width:min(var(--max),calc(100% - 30px))}.cards,.projects{grid-template-columns:1fr}.hero h1{font-size:2.8rem}section{padding:58px 0}.contact-box{padding:25px}}
-
-/* Brand polish and interactive details */
-::selection{background:var(--accent);color:#101216}
-a,button,.card,.project,.pill{transition:color .2s ease,background .2s ease,border-color .2s ease,transform .2s ease,box-shadow .2s ease}
-.card:hover,.project:hover{transform:translateY(-5px);border-color:#806d42;box-shadow:0 18px 42px #0005}
-.btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px #c8a85b25}
-.brand-mark{font-weight:900}
-section[id]{scroll-margin-top:88px}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}
-.reveal.visible{opacity:1;transform:translateY(0)}
-.footer-links{display:flex;gap:18px;flex-wrap:wrap}
-.footer-links a:hover{color:var(--accent2)}
-.back-top{position:fixed;right:18px;bottom:18px;z-index:8;width:42px;height:42px;border:1px solid var(--accent);border-radius:50%;background:#111820;color:var(--accent2);display:grid;place-items:center;font-size:1.15rem;opacity:0;pointer-events:none;transform:translateY(8px)}
-.back-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
-.contact-form input:focus-visible,.contact-form textarea:focus-visible,.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--accent2);outline-offset:3px}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
-
-
-/* White & blue visual theme */
-:root{--bg:#f5f8fc;--panel:#ffffff;--panel2:#eef4fb;--text:#172b45;--muted:#5c6f86;--line:#d9e3ef;--accent:#2568c7;--accent2:#174f9d}
-body{background:var(--bg);color:var(--text)}
-header{background:rgba(255,255,255,.94)}
-.brand-mark{border-color:var(--accent);color:var(--accent2);box-shadow:inset 0 0 12px #2568c718}
-nav{color:#425873}nav a:hover,.textlink:hover{color:var(--accent)}
-.nav-cta,.btn{border-color:var(--accent)}
-.nav-cta:hover,.btn.primary{background:var(--accent);color:#fff}
-.menu{
-  width:44px;height:42px;padding:9px;
-  display:none;flex-direction:column;justify-content:center;gap:5px;
-  background:#fff;border:1px solid #d9e3ef;border-radius:8px;
-  color:var(--accent);cursor:pointer;
+:root{
+--navy:#102b4e;
+--blue:#2568c7;
+--pale:#eef5ff;
+--ink:#172b45;
+--muted:#61738b;
+--line:#dce6f2;
+--shadow:0 16px 45px rgba(24,63,111,.10);
 }
-.menu span{display:block;width:100%;height:2.5px;background:#2568c7;border-radius:5px}
-.menu:focus-visible{outline:2px solid #2568c7;outline-offset:3px}
-.hero{background:radial-gradient(ellipse at 78% 28%,rgba(37,104,199,.13),transparent 34%),linear-gradient(135deg,#ffffff,#edf4fc 65%,#f7faff)}
-.eyebrow{color:var(--accent2)}
-.hero h1 em{color:var(--accent)}
-.lead{color:var(--muted)}
-.btn.secondary{border-color:#9aadc4;color:#29425f}.hero-note{color:#687d96}
-.logo-card{background:linear-gradient(145deg,#fff,#eaf2fb);border:1px solid #d7e3f0;border-radius:12px;padding:22px;box-shadow:0 24px 60px #1d41651a}
-.logo-card img{background:#f0f5fb}
-.card{background:#fff;border-color:var(--line)}
-.icon{border-color:#b9d0ed;color:var(--accent2)}
-.about{background:#edf4fb;border-color:var(--line)}
-.about-mark{color:#d4e1f0}.about-mark span{color:var(--accent)}
-.pill{border-color:#cbd9e8;color:#3c5572}
-.project{background:linear-gradient(140deg,#fff,#edf4fb);border-color:var(--line)}
-.project small{color:var(--accent2)}
-.project p,.project-note{color:#5c6f86}
-.contact{background:radial-gradient(ellipse at 50% 100%,rgba(37,104,199,.10),transparent 55%),#edf4fb}
-.contact-box{background:#fff;border-color:#d5e1ef}
-.contact-form label{color:#29425f}
-.contact-form input,.contact-form textarea{background:#f8fbff;border-color:#cbd9e8;color:#172b45}
-.form-note{color:#687d96}
-.contact-box p{color:var(--muted)}
-footer{color:#61758d;border-color:var(--line)}
-@media(max-width:800px){nav{background:#fff;border-color:var(--line)}}
-::selection{background:#cfe2fb;color:#17375f}
-.card:hover,.project:hover{border-color:#8db5e6;box-shadow:0 18px 42px #244c761a}
-.btn:hover{box-shadow:0 8px 24px #2568c725}
-.footer-links a:hover{color:var(--accent)}
-.back-top{border-color:var(--accent);background:#fff;color:var(--accent2);box-shadow:0 6px 20px #1b35551a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.65}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,92%);margin:auto}
+
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{font-size:23px;font-weight:900;letter-spacing:-1px;color:var(--navy)}
+.logo span{color:var(--blue)}
+.navlinks{display:flex;align-items:center;gap:25px;font-size:14px;font-weight:700;color:#40536c}
+.navlinks a:hover,.navlinks a.active{color:var(--blue)}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:9px;background:var(--blue);color:white;font-weight:700;border:1px solid var(--blue);transition:.2s}
+.nav-cta:hover,.btn:hover{background:var(--navy);border-color:var(--navy);transform:translateY(-2px)}
+.menu-btn{display:none;border:1px solid var(--line);background:white;border-radius:8px;padding:8px 11px;font-size:22px;color:var(--navy)}
+
+.hero{padding:100px 0 88px;background:radial-gradient(circle at 85% 15%,#dceaff 0,transparent 32%),linear-gradient(135deg,#f8fbff,#edf5ff)}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:55px}
+.eyebrow{display:inline-block;color:var(--blue);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:15px}
+.hero h1{font-size:clamp(42px,6vw,68px);line-height:1.08;letter-spacing:-2.5px;color:var(--navy);max-width:700px}
+.hero h1 span,.gradient-text{color:var(--blue)}
+.hero p{font-size:18px;color:var(--muted);max-width:620px;margin:22px 0 28px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn.secondary{background:white;color:var(--navy);border-color:#b9cce3}
+.hero-card{background:white;border:1px solid var(--line);padding:30px;border-radius:22px;box-shadow:var(--shadow)}
+.hero-card .mark{width:60px;height:60px;border-radius:16px;background:var(--pale);color:var(--blue);display:grid;place-items:center;font-size:25px;font-weight:900;margin-bottom:22px}
+.hero-card h3{font-size:22px;color:var(--navy);margin-bottom:10px}
+.hero-card p{font-size:15px;margin:0}
+.hero-note{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+
+section{padding:82px 0}
+.section-heading{text-align:center;max-width:720px;margin:0 auto 42px}
+.section-heading h2{font-size:clamp(30px,4vw,43px);line-height:1.2;color:var(--navy);letter-spacing:-1px}
+.section-heading p{color:var(--muted);margin-top:12px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:white;border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 8px 28px rgba(24,63,111,.05)}
+.card-icon{width:46px;height:46px;border-radius:12px;background:var(--pale);display:grid;place-items:center;color:var(--blue);font-size:21px;font-weight:800;margin-bottom:17px}
+.card h3{color:var(--navy);font-size:19px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:14px}
+.soft{background:#f6f9fe}
+
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center}
+.about-badge{background:linear-gradient(145deg,var(--navy),var(--blue));border-radius:22px;min-height:260px;display:grid;place-items:center;color:white;font-size:76px;font-weight:900;box-shadow:var(--shadow)}
+.about-copy h2{font-size:clamp(30px,4vw,42px);line-height:1.2;color:var(--navy);margin-bottom:15px}
+.about-copy p{color:var(--muted);margin-bottom:15px}
+.pill-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
+.pill{background:var(--pale);color:var(--navy);border:1px solid #d9e8fb;border-radius:30px;padding:7px 12px;font-size:12px;font-weight:700}
+
+.work-card{overflow:hidden;padding:0}
+.work-art{height:150px;background:linear-gradient(135deg,#e5efff,#c9ddfa);display:grid;place-items:center;color:var(--blue);font-size:48px;font-weight:900}
+.work-copy{padding:23px}
+.work-copy small{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:1px}
+.work-copy h3{margin:7px 0}
+.work-note{text-align:center;color:var(--muted);font-size:13px;margin-top:22px}
+
+/* PRICING SECTION */
+.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+.price-card{position:relative;background:white;border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.price-card.featured{border:2px solid var(--blue);transform:translateY(-8px)}
+.popular{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--blue);color:white;padding:5px 16px;border-radius:30px;font-size:11px;font-weight:800;white-space:nowrap;letter-spacing:.5px}
+.plan-name{font-size:13px;color:var(--blue);font-weight:900;letter-spacing:1.5px}
+.price{font-size:37px;font-weight:900;color:var(--navy);margin:10px 0 2px;letter-spacing:-1px}
+.price-caption{font-size:13px;color:var(--muted);min-height:42px}
+.price-divider{border:0;border-top:1px solid var(--line);margin:20px 0}
+.features{list-style:none;display:grid;gap:11px;margin:0 0 25px;flex:1}
+.features li{font-size:14px;color:#40536c}
+.features li:before{content:'✓';color:var(--blue);font-weight:900;margin-right:9px}
+.price-card .btn{width:100%;margin-top:auto}
+.pricing-note{text-align:center;color:var(--muted);font-size:13px;margin:27px auto 0;max-width:800px}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;align-items:start}
+.contact-info h3{font-size:25px;color:var(--navy);margin-bottom:12px}
+.contact-info p{color:var(--muted);margin-bottom:18px}
+.contact-info a{color:var(--blue);font-weight:700}
+.contact-form{background:white;border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:var(--shadow)}
+.contact-form label{display:block;font-size:13px;font-weight:700;color:var(--navy);margin:12px 0 6px}
+.contact-form input,.contact-form textarea{width:100%;padding:13px 14px;border:1px solid #cbd8e8;border-radius:8px;font:inherit;font-size:14px;outline:none}
+.contact-form input:focus,.contact-form textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #2568c71c}
+.contact-form textarea{resize:vertical}
+.contact-form button{margin-top:16px;cursor:pointer}
+.form-note{font-size:12px;color:var(--muted);margin-top:12px}
+
+footer{background:var(--navy);color:#dce8f8;padding:32px 0}
+.footer-content{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.footer-content .logo{color:white}
+.footer-content p{font-size:13px;color:#c4d4e9}
+#backToTop{position:fixed;right:22px;bottom:22px;width:44px;height:44px;border:0;border-radius:50%;background:var(--blue);color:white;font-size:22px;cursor:pointer;box-shadow:var(--shadow);display:none}
+#backToTop.show{display:block}
+
+@media(max-width:850px){
+.menu-btn{display:block}
+.nav-cta{display:none}
+.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:white;border-bottom:1px solid var(--line);padding:18px 4%;flex-direction:column;align-items:flex-start;gap:16px}
+.navlinks.active{display:flex}
+.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+.hero{padding:72px 0}
+.hero-card{max-width:520px}
+.cards{grid-template-columns:repeat(2,1fr)}
+.pricing-grid{grid-template-columns:1fr;max-width:520px;margin:auto}
+.price-card.featured{transform:none}
+.about-badge{min-height:190px}
+.footer-content{justify-content:center;text-align:center;flex-direction:column}
+}
+@media(max-width:560px){
+section{padding:62px 0}
+.cards{grid-template-columns:1fr}
+.hero h1{letter-spacing:-1.5px}
+.hero p{font-size:16px}
+.hero-actions .btn{width:100%}
+.contact-form{padding:19px}
+.price{font-size:34px}
+}
 </style>
 </head>
 
 <body>
-<header>
-<div class="wrap nav">
-<a class="brand" href="#home"><span class="brand-mark">BX</span><span>BLACK X</span></a>
-<nav id="navlinks">
+
+<header class="site-header">
+<div class="container nav">
+<a class="logo" href="#home">BLACK<span>X</span>PROFESSIONAL</a>
+<button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+<nav class="navlinks" id="navlinks">
 <a href="#home">Home</a>
 <a href="#about">About</a>
 <a href="#services">Services</a>
 <a href="#work">Our Work</a>
+<a class="active" href="#pricing">Pricing</a>
 <a href="#contact">Contact</a>
 </nav>
 <a class="nav-cta" href="#contact">Start a Project</a>
-<button class="menu" id="menuBtn" type="button" aria-label="Open navigation" aria-expanded="false">
-<span></span><span></span><span></span>
-</button>
 </div>
 </header>
 
 <main>
+
 <section class="hero" id="home">
-<div class="wrap hero-grid">
+<div class="container hero-grid">
 <div>
-<div class="eyebrow">BLACK X · Professional Group</div>
-<h1>Digital ideas.<br><em>Real-world</em> impact.</h1>
-<p class="lead">We help businesses move forward with thoughtful websites, practical software, and smarter digital workflows.</p>
-<div class="actions">
-<a class="btn primary" href="#services">Explore Services</a>
+<span class="eyebrow">BLACK X · PROFESSIONAL GROUP</span>
+<h1>Digital ideas.<br><span>Real-world impact.</span></h1>
+<p>We help businesses move forward with thoughtful websites, practical software, and smarter digital workflows.</p>
+<div class="hero-actions">
+<a class="btn" href="#services">Explore Services</a>
 <a class="btn secondary" href="#contact">Discuss a Project</a>
 </div>
-<p class="hero-note">Clear communication · Practical solutions · Built around your goals</p>
+<div class="hero-note">Clear communication · Practical solutions · Built around your goals</div>
 </div>
-<div class="logo-card">
-<img alt="BLACK X Professional Group logo" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' rx='12' fill='%23f0f5fb'/%3E%3Ctext x='200' y='145' font-family='Arial' font-size='100' font-weight='bold' text-anchor='middle' fill='%231b3555'%3EBX%3C/text%3E%3Cpath d='M95 170H305' stroke='%232568c7' stroke-width='5'/%3E%3Ctext x='200' y='205' font-family='Arial' font-size='19' font-weight='bold' letter-spacing='5' text-anchor='middle' fill='%231b3555'%3EBLACK X%3C/text%3E%3C/svg%3E">
-<div class="logo-caption">THINK BEYOND · BUILD BEYOND</div>
+<div class="hero-card">
+<div class="mark">BX</div>
+<h3>Think beyond. Build beyond.</h3>
+<p>Professional digital solutions designed to help your business present itself clearly and work smarter.</p>
+<div class="hero-note">Websites · Business tools · Digital solutions</div>
 </div>
 </div>
 </section>
 
 <section id="services">
-<div class="wrap">
-<div class="section-head">
-<div class="eyebrow">What we do</div>
+<div class="container">
+<div class="section-heading">
+<span class="eyebrow">WHAT WE DO</span>
 <h2>Digital services that solve real problems.</h2>
 <p>Focused, useful solutions for people and businesses that want to work smarter and present themselves professionally.</p>
 </div>
 <div class="cards">
-<article class="card"><div class="icon">01</div><h3>Website Development</h3><p>Responsive business websites and landing pages designed to explain your offer clearly and build trust.</p></article>
-<article class="card"><div class="icon">02</div><h3>Business Spreadsheets</h3><p>Organized Excel and Sheets tools for inventory, sales tracking, reporting, and everyday operations.</p></article>
-<article class="card"><div class="icon">03</div><h3>AI & Automation</h3><p>Practical AI-assisted workflows that reduce repetitive tasks and help teams save time.</p></article>
-<article class="card"><div class="icon">04</div><h3>Software Solutions</h3><p>Simple, purpose-built digital tools shaped around a business need and a clear scope.</p></article>
-<article class="card"><div class="icon">05</div><h3>Digital Design</h3><p>Clean visual assets for brands, presentations, social content, and online communication.</p></article>
-<article class="card"><div class="icon">06</div><h3>Technical Support</h3><p>Help with setup, troubleshooting, and improving existing digital tools and workflows.</p></article>
+<article class="card"><div class="card-icon">01</div><h3>Website Development</h3><p>Responsive business websites and landing pages designed to explain your offer clearly and build trust.</p></article>
+<article class="card"><div class="card-icon">02</div><h3>Business Spreadsheets</h3><p>Organized Excel and Sheets tools for inventory, sales tracking, reporting, and everyday operations.</p></article>
+<article class="card"><div class="card-icon">03</div><h3>AI & Automation</h3><p>Practical AI-assisted workflows that reduce repetitive tasks and help teams save time.</p></article>
+<article class="card"><div class="card-icon">04</div><h3>Software Solutions</h3><p>Simple, purpose-built digital tools shaped around a business need and a clear scope.</p></article>
+<article class="card"><div class="card-icon">05</div><h3>Digital Design</h3><p>Clean visual assets for brands, presentations, social content, and online communication.</p></article>
+<article class="card"><div class="card-icon">06</div><h3>Technical Support</h3><p>Help with setup, troubleshooting, and improving existing digital tools and workflows.</p></article>
 </div>
 </div>
 </section>
 
-<section class="about" id="about">
-<div class="wrap about-grid">
-<div>
-<div class="eyebrow">About BLACK X</div>
-<div class="about-mark">BX<span>.</span></div>
-</div>
+<section class="soft" id="about">
+<div class="container about-grid">
+<div class="about-badge">BX.</div>
 <div class="about-copy">
+<span class="eyebrow">ABOUT BLACK X</span>
 <h2>Professional thinking. Practical delivery.</h2>
-<p>BLACK X Professional Group is building a digital services brand focused on accessible technology and useful business solutions. Our approach is simple: understand the problem, agree on the scope, and deliver work that is clear, reliable, and easy to use.</p>
-<div class="values">
+<p>BLACK X Professional Group is building a digital services brand focused on accessible technology and useful business solutions.</p>
+<p>Our approach is simple: understand the problem, agree on the scope, and deliver work that is clear, reliable, and easy to use.</p>
+<div class="pill-row">
 <span class="pill">Clarity</span>
 <span class="pill">Reliability</span>
 <span class="pill">Continuous learning</span>
@@ -170,93 +211,168 @@ footer{color:#61758d;border-color:var(--line)}
 </section>
 
 <section id="work">
-<div class="wrap">
-<div class="section-head">
-<div class="eyebrow">Our work</div>
+<div class="container">
+<div class="section-heading">
+<span class="eyebrow">OUR WORK</span>
 <h2>Selected solutions</h2>
 <p>These are the types of projects BLACK X is preparing to deliver. Portfolio examples will be added as completed client work becomes available.</p>
 </div>
-<div class="projects">
-<article class="project"><small>Business tools</small><h3>Inventory & Sales Tracker</h3><p>A structured spreadsheet concept for tracking stock movement, sales, and basic summaries.</p></article>
-<article class="project"><small>Web presence</small><h3>Small Business Website</h3><p>A responsive website concept that presents services, answers common questions, and guides visitors to contact.</p></article>
+<div class="cards">
+<article class="card work-card">
+<div class="work-art">▦</div>
+<div class="work-copy"><small>Business tools</small><h3>Inventory & Sales Tracker</h3><p>A structured spreadsheet concept for tracking stock movement, sales, and basic summaries.</p></div>
+</article>
+<article class="card work-card">
+<div class="work-art">⌘</div>
+<div class="work-copy"><small>Web presence</small><h3>Small Business Website</h3><p>A responsive website concept that presents services, answers common questions, and guides visitors to contact.</p></div>
+</article>
 </div>
-<p class="project-note">Note: These are illustrative service examples, not claims of completed client projects. Project details can be shared as the portfolio grows.</p>
+<p class="work-note">Note: These are illustrative service examples, not claims of completed client projects.</p>
 </div>
-</section><section id="contact">
-  <div class="container">
-    <div class="section-heading">
-      <span class="eyebrow">GET IN TOUCH</span>
-      <h2>Let's build something <span class="gradient-text">great.</span></h2>
-      <p>Have a project or an idea? Send us a message.</p>
-    </div>
-
-    <div class="contact-grid">
-      <div class="contact-info">
-        <h3>Contact BLACK X</h3>
-        <p>We welcome questions, project inquiries and collaboration opportunities.</p>
-        <a href="mailto:blackxprofessional@gmail.com">
-          blackxprofessional@gmail.com
-        </a>
-      </div>
-
-      <form action="https://formsubmit.app/f/7hbeupqqbq" method="POST" class="contact-form">
-        <input type="hidden" name="_subject" value="New message from BLACK X website">
-        <input type="text" name="_gotcha" style="display:none">
-
-        <label for="name">Your Name</label>
-        <input id="name" type="text" name="name" placeholder="Enter your name" required>
-
-        <label for="email">Email Address</label>
-        <input id="email" type="email" name="email" placeholder="Enter your email" required>
-
-        <label for="message">Your Message</label>
-        <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
-
-        <button type="submit" class="btn primary">Send Message</button>
-      </form>
-    </div>
-  </div>
 </section>
 
+<!-- PRICING SECTION -->
+<section class="soft" id="pricing">
+<div class="container">
+<div class="section-heading">
+<span class="eyebrow">SIMPLE, CLEAR PRICING</span>
+<h2>Choose the right package.</h2>
+<p>Introductory website development packages for individuals and growing businesses.</p>
+</div>
+
+<div class="pricing-grid">
+
+<article class="price-card">
+<div class="plan-name">BASIC</div>
+<div class="price">PKR 5,000</div>
+<p class="price-caption">A simple online presence for individuals and small businesses.</p>
+<hr class="price-divider">
+<ul class="features">
+<li>1-page professional website</li>
+<li>Mobile-friendly design</li>
+<li>About and services sections</li>
+<li>Contact information and form</li>
+<li>2 revision rounds</li>
+<li>Estimated delivery: 3–4 days</li>
+</ul>
+<a class="btn secondary" href="#contact">Get Started</a>
+</article>
+
+<article class="price-card featured">
+<div class="popular">RECOMMENDED</div>
+<div class="plan-name">STANDARD</div>
+<div class="price">PKR 12,000</div>
+<p class="price-caption">A complete website for growing businesses.</p>
+<hr class="price-divider">
+<ul class="features">
+<li>Up to 5 website pages</li>
+<li>Modern responsive design</li>
+<li>Contact form</li>
+<li>WhatsApp contact button</li>
+<li>About and services sections</li>
+<li>3 revision rounds</li>
+<li>Estimated delivery: 5–7 days</li>
+</ul>
+<a class="btn" href="#contact">Get Started</a>
+</article>
+
+<article class="price-card">
+<div class="plan-name">PREMIUM</div>
+<div class="price">PKR 25,000</div>
+<p class="price-caption">A broader online presence with more custom sections.</p>
+<hr class="price-divider">
+<ul class="features">
+<li>Up to 8 website pages</li>
+<li>Custom professional design</li>
+<li>Contact form and WhatsApp button</li>
+<li>Portfolio or gallery section</li>
+<li>Basic SEO setup</li>
+<li>4 revision rounds</li>
+<li>Estimated delivery: 8–12 days</li>
+</ul>
+<a class="btn secondary" href="#contact">Get Started</a>
+</article>
+
+</div>
+
+<p class="pricing-note">Additional pages, domain, paid hosting, third-party services and work outside the agreed scope are charged separately. Final price and delivery time are confirmed after discussing project requirements. Introductory prices may change.</p>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+<div class="section-heading">
+<span class="eyebrow">GET IN TOUCH</span>
+<h2>Let's build something <span class="gradient-text">great.</span></h2>
+<p>Have a project in mind? Tell us what you need and we can discuss the right next step.</p>
+</div>
+
+<div class="contact-grid">
+<div class="contact-info">
+<h3>Contact BLACK X</h3>
+<p>We welcome questions, project inquiries and collaboration opportunities.</p>
+<a href="mailto:blackxprofessional@gmail.com">blackxprofessional@gmail.com</a>
+</div>
+
+<form class="contact-form" action="https://formsubmit.app/f/7hbeupqqbq" method="POST">
+<input type="hidden" name="_subject" value="New message from BLACKXPROFESSIONAL website">
+<input type="text" name="_gotcha" style="display:none">
+
+<label for="name">Your Name</label>
+<input id="name" name="name" type="text" placeholder="Enter your name" required>
+
+<label for="email">Email Address</label>
+<input id="email" name="email" type="email" placeholder="Enter your email" required>
+
+<label for="message">Your Message</label>
+<textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+
+<button class="btn" type="submit">Send Message</button>
+<p class="form-note">Your message will be sent to our team. We will get back to you by email.</p>
+</form>
+</div>
+</div>
+</section>
+
+</main>
+
 <footer>
-  <div class="container footer-content">
-    <a class="logo" href="#home">BLACK<span>X</span></a>
-    <p>Think beyond. Build beyond.</p>
-    <p>© <span id="year"></span> BLACKXPROFESSIONAL. All rights reserved.</p>
-  </div>
+<div class="container footer-content">
+<a class="logo" href="#home">BLACK<span>X</span>PROFESSIONAL</a>
+<p>Think beyond. Build beyond.</p>
+<p>© <span id="year"></span> BLACKXPROFESSIONAL. All rights reserved.</p>
+</div>
 </footer>
 
 <button id="backToTop" aria-label="Back to top">↑</button>
 
 <script>
-  const menuBtn = document.getElementById("menuBtn");
-  const navlinks = document.getElementById("navlinks");
+const menuBtn = document.getElementById('menuBtn');
+const navlinks = document.getElementById('navlinks');
 
-  if (menuBtn && navlinks) {
-    menuBtn.addEventListener("click", () => {
-      const isOpen = navlinks.classList.toggle("active");
-      menuBtn.setAttribute("aria-expanded", isOpen);
-    });
+menuBtn.addEventListener('click', () => {
+  const open = navlinks.classList.toggle('active');
+  menuBtn.setAttribute('aria-expanded', String(open));
+});
 
-    navlinks.querySelectorAll("a").forEach(link => {
-      link.addEventListener("click", () => {
-        navlinks.classList.remove("active");
-        menuBtn.setAttribute("aria-expanded", "false");
-      });
-    });
-  }
-
-  document.getElementById("year").textContent = new Date().getFullYear();
-
-  const backToTop = document.getElementById("backToTop");
-
-  window.addEventListener("scroll", () => {
-    backToTop.classList.toggle("show", window.scrollY > 400);
+navlinks.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    navlinks.classList.remove('active');
+    menuBtn.setAttribute('aria-expanded', 'false');
   });
+});
 
-  backToTop.addEventListener("click", () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  });
+document.getElementById('year').textContent = new Date().getFullYear();
+
+const topBtn = document.getElementById('backToTop');
+
+window.addEventListener('scroll', () => {
+  topBtn.classList.toggle('show', window.scrollY > 400);
+});
+
+topBtn.addEventListener('click', () => {
+  window.scrollTo({top: 0, behavior: 'smooth'});
+});
 </script>
 
 </body>
